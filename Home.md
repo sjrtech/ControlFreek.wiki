@@ -5,6 +5,7 @@ Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-
 ![AD1](https://github.com/sjrtech/ControlFreek/blob/master/images/ad_whiteboard.jpg)  
   
 Includes:  
+* PURE analog - no digital sampling
 * Main Input (from guitar)  
 * Main Output (to amp)  
 * 4 Auxiliary Outputs (for more amps or tuner)    

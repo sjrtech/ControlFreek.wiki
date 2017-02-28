@@ -2,7 +2,7 @@ Welcome to the **Control Freek** wiki!
 
 What is **Control Freek**?  An electric guitar effects pedal controller.  
 Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stompbox_ to allow the effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing foot switch controls.  
-![AD1](https://github.com/sjrtech/ControlFreek/blob/master/images/ad_whiteboard.jpg)
+![AD1](https://github.com/sjrtech/ControlFreek/blob/master/images/ad_whiteboard.jpg)  
   
 Includes:  
 * Main Input (from guitar)  
@@ -17,4 +17,8 @@ Includes:
   
 ALPHA TESTING IS UNDER WAY!!    
   
-(Yes, I misspelled FREEK on purpose.)
+(Yes, I misspelled FREEK on purpose.)  
+![app1](https://github.com/sjrtech/ControlFreek/blob/master/images/app_scrnshot.png)  
+![brk1](https://github.com/sjrtech/ControlFreek/blob/master/images/breakout_pedals.jpg)  
+![stmp1](https://github.com/sjrtech/ControlFreek/blob/master/images/stomp.jpg)  
+

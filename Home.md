@@ -17,7 +17,7 @@ Includes:
   
 ALPHA TESTING IS UNDER WAY!!    
   
-(Yes, I misspelled FREEK on purpose.)  
+(Yes, I misspelled FREEK on purpose... same with the extra arm!)  
 ![app1](https://github.com/sjrtech/ControlFreek/blob/master/images/app_scrnshot.png)  
 ![brk1](https://github.com/sjrtech/ControlFreek/blob/master/images/breakout_pedals.jpg)  
 ![stmp1](https://github.com/sjrtech/ControlFreek/blob/master/images/stomp.jpg)  

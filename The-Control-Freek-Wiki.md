@@ -13,6 +13,9 @@ Includes:
 * 6 Footswitch Outputs - control external effects such as amp built-in effects, rack mounted devices, or pedals with footswitch inputs  
 * MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
+** Select which effects are included and change the order! 
+** Each includes custom footswitch config
+** Each includes custom MIDI messages
 * Loop config select footswitches and "Trick Shot" and "Dive Bomb" footswitches for customizing control (only "Trick Shot" included on prototype pictures)  
 * Configure wirelessly via Android Open Source Application (this .git).  Developed using Qt.  Tested on Linux too!
   

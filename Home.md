@@ -17,13 +17,10 @@ Includes:
 ** Each includes custom footswitch config
 ** Each includes custom MIDI messages
 * Loop config select footswitches and "Trick Shot" and "Dive Bomb" footswitches for customizing control (only "Trick Shot" included on prototype pictures)  
-* Configure wirelessly via Android Open Source Application (this .git).  Developed using Qt.  Tested on Linux too!
+* Configure via Bluetooth and Android Open Source Application (this .git).  Developed using Qt.  (Developed and Tested on Linux too!)
   
-ALPHA TESTING IS UNDER WAY!!    
-  
-(Yes, I misspelled FREEK on purpose... same with the extra arm!)  
-[Software Info](https://github.com/sjrtech/ControlFreek/wiki/Software)
+[More Software Info](https://github.com/sjrtech/ControlFreek/wiki/Software)
 
-[Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware)
+[More Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware)
 
 For more info or to reserve your hardware email: info@sjrtech.com

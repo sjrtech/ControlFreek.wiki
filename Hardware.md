@@ -12,7 +12,7 @@ Estimated cost: $450 including:
 
 [Back to Main Wiki](https://github.com/sjrtech/ControlFreek/wiki/Home)
 
-Prototypes:
+Prototype in service for 1 month.. Make some improvements for Spring 2017 release!!
 ![(C2Image)](https://github.com/sjrtech/ControlFreek/blob/master/images/C2_Both.JPG)
 ![(C3Image)](https://github.com/sjrtech/ControlFreek/blob/master/images/C3_Both.JPG)
 ![(C3_backImage)](https://github.com/sjrtech/ControlFreek/blob/master/images/C3_Both_back.JPG)

@@ -26,8 +26,4 @@ ALPHA TESTING IS UNDER WAY!!
 
 [Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware)
 
-![app1](https://github.com/sjrtech/ControlFreek/blob/master/images/app_scrnshot.png)  
-![brk1](https://github.com/sjrtech/ControlFreek/blob/master/images/breakout_pedals.jpg)  
-![stmp1](https://github.com/sjrtech/ControlFreek/blob/master/images/stomp.jpg)  
-
 For more info or to reserve your hardware email: info@sjrtech.com

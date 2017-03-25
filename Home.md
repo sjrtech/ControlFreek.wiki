@@ -23,4 +23,6 @@ Includes:
 
 [More Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware)
 
+Planned release Spring 2017!!
+
 For more info or to reserve your hardware email: info@sjrtech.com

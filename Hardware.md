@@ -7,7 +7,8 @@ Estimated cost: $450 including:
 * Power supply 110/220VAC to 9V (standard pedal plug and polarity)
 * Software is free!!!  Updates are free!! Right here on this Git... click on "Code" tab then releases!
 * Hardware will include 30-day money back guarantee - lifetime replace/repair at 1/2 sale price (on date of repair)  
-(Purchase on [Etsy.com](Etsy.com) soon!)
+
+*Purchase on [Etsy.com](Etsy.com) coming soon!
 
 [Back to Main Wiki](https://github.com/sjrtech/ControlFreek/wiki/Home)
 

@@ -1,4 +1,4 @@
-Welcome to the **Control Freek** wiki!
+SJRtech is proud to introduce the **Control Freek** !!!
 
 What is **Control Freek**?  An electric guitar effects pedal controller.  
 Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stompbox_ to allow the effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing foot switch controls.  
@@ -17,7 +17,7 @@ Includes:
 ** Each includes custom footswitch config
 ** Each includes custom MIDI messages
 * Loop config select footswitches and "Trick Shot" and "Dive Bomb" footswitches for customizing control (only "Trick Shot" included on prototype pictures)  
-* Configure via Bluetooth and Android Open Source Application (this .git).  Developed using Qt.  (Developed and Tested on Linux too!)
+* Configure via Bluetooth and Android Open Source Application (this .git).  iPhone support is planned!!  Developed using Qt.  (Developed and Tested on Linux too!)
   
 [More Software Info](https://github.com/sjrtech/ControlFreek/wiki/Software)
 

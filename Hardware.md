@@ -1,6 +1,6 @@
 # Hardware info
 Contact info@sjrtech.com if interested in purchasing hardware.  
-Estimated cost: $450 including:
+Estimated cost: $450 (Purchase on [Etsy.com](Etsy.com) coming soon!) includes:
 * Breakout Box: Connect pedals, amp, guitar... everything!!
 * Stompbox:  The footswitch controller - a rugged metal box design is in the works!
 * Datalink cable (standard Ethernet RJ-11) 
@@ -8,7 +8,6 @@ Estimated cost: $450 including:
 * Software is free!!!  Updates are free!! Right here on this Git... click on "Code" tab (above) then releases (coming Spring 2017)!
 * Hardware will include 30-day money back guarantee - lifetime replace/repair at 1/2 sale price (on date of repair)  
 
-*Purchase on [Etsy.com](Etsy.com) coming soon!
 
 [Back to Main Wiki](https://github.com/sjrtech/ControlFreek/wiki/Home)
 

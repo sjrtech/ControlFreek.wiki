@@ -1,7 +1,8 @@
 # Control Freek Software
 Software is free!!! Updates are free!  Source code is free!!  .. as all software should be!!!  
+Join the development effort or make your own mods for your own style of playing!!
 
-Version 0.3 is ready for testing!!
+Version 0.4 is ready for testing!!
 Updated controls... not in final format, but much easier to use than previous revisions.
 
 [Back to Main Wiki](https://github.com/sjrtech/ControlFreek/wiki/Home)

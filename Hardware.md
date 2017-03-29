@@ -11,6 +11,17 @@ Estimated cost: $450 (Purchase on [Etsy.com](Etsy.com) coming soon!) includes:
 
 [Back to Main Wiki](https://github.com/sjrtech/ControlFreek/wiki/Home)
 
+***
+
+_**NEWS (29 March 20017) !!!**_  
+NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! 
+* Improve the MIDI interface to include IN/OUT/THRU options!
+* Brighter LCD Backlight!
+* Dive Bomb Button (2nd Trick Shot)!
+* Custom Rugged Metal Stompbox Design.. pics soon!
+
+***
+
 Prototype in service for 1 month.. Make some improvements for Spring 2017 release!!
 ![(C2Image)](https://github.com/sjrtech/ControlFreek/blob/master/images/C2_Both.JPG)
 ![(C3Image)](https://github.com/sjrtech/ControlFreek/blob/master/images/C3_Both.JPG)

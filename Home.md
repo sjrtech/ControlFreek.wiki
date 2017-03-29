@@ -5,12 +5,12 @@ Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-
 ![AD1](https://github.com/sjrtech/ControlFreek/blob/master/images/ad_whiteboard.jpg)  
   
 Includes:  
-* PURE analog - no digital sampling
+* PURE analog - no digital sampling - **preserves your sound** - Handles overdriven signals up to ~3Vp-p!!
 * Main Input (from guitar)  
 * Main Output (to amp)  
-* 4 Auxiliary Outputs (for more amps or tuner)    
-* 7 Pedal Loops - controls on/off and can change order!!  
-* 6 Footswitch Outputs - control external effects such as amp built-in effects, rack mounted devices, or pedals with footswitch inputs  
+* SEVEN Pedal Loops - Connect up to 7 pedals and control on/off and change the order!!  Daisy chain more "Breakout" boxes for infinite pedal control!! (Why do I call it Control Freek?)
+* FOUR Auxiliary Outputs (for more amps or tuner)    
+* SIX Footswitch Outputs - ISOLATED RELAYS to control external effects such as amp built-in effects, rack mounted devices, or pedals with footswitch inputs  
 * MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
 ** Select which effects are included and change the order! 

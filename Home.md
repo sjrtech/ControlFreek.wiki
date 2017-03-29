@@ -1,5 +1,5 @@
-SJRtech is proud to introduce the **Control Freek** !!!
-***
+# SJRtech is proud to introduce the **Control Freek** !!!
+
 _**NEWS (29 March 2017) !!!**_  
 NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th planned release!
 * Improve the MIDI interface to include IN/OUT/THRU options!
@@ -9,16 +9,16 @@ NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th pl
 ***
 
 What is **Control Freek**?  An electric guitar effects pedal controller.  
-Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stompbox_ to allow the effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing foot switch controls.  
+Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stompbox_ to allow the electric guitart effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing footswitch controls.  
 ![AD1](https://github.com/sjrtech/ControlFreek/blob/master/images/ad_whiteboard.jpg)  
   
 Includes:  
-* PURE analog - no digital sampling - **preserves your sound** - Handles overdriven signals up to ~3Vp-p!!
+* PURE analog - no digital sampling - **preserves your sound** - Handles over-driven signals up to ~3Vp-p!!
 * Main Input (from guitar)  
 * Main Output (to amp)  
-* SEVEN Pedal Loops - Connect up to 7 pedals and control on/off and change the order!!  Daisy chain more "Breakout" boxes for infinite pedal control!! (Why do I call it Control Freek?)
-* FOUR Auxiliary Outputs (for more amps or tuner)    
-* SIX Footswitch Outputs - ISOLATED RELAYS to control external effects such as amp built-in effects, rack mounted devices, or pedals with footswitch inputs  
+* SEVEN Pedal Loops - Connect up to 7 guitar effect pedals and control on/off and change the order!!  Daisy chain more "Breakout" boxes for infinite pedal control!! (Why do I call it Control Freek?)
+* FOUR Auxiliary Outputs (for more guitar amps, mixer or guitar tuner pedal)    
+* SIX Footswitch Outputs - ISOLATED RELAYS to control external audio effects such as amp built-in effects, rack mounted devices, or guitar effect pedals with footswitch inputs  
 * MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
 ** Select which effects are included and change the order! 

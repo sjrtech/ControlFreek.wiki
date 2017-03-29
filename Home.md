@@ -1,4 +1,4 @@
-# SJRtech is proud to introduce the **Control Freek** !!!
+## SJRtech is proud to introduce the **Control Freek** !!!
 
 _**NEWS (29 March 2017) !!!**_  
 NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th planned release!

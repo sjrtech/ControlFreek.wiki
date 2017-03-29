@@ -13,7 +13,7 @@ Estimated cost: $450 (Purchase on [Etsy.com](Etsy.com) coming soon!) includes:
 
 ***
 _**NEWS (29 March 20017) !!!**_  
-NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! I will expedite this for March 31 planned release!
+NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! I will expedite this for April 30th planned release!
 * Improve the MIDI interface to include IN/OUT/THRU options!
 * Brighter LCD Backlight!
 * Dive Bomb Button (2nd Trick Shot)!

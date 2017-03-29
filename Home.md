@@ -1,4 +1,12 @@
 SJRtech is proud to introduce the **Control Freek** !!!
+***
+_**NEWS (29 March 2017) !!!**_  
+NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th planned release!
+* Improve the MIDI interface to include IN/OUT/THRU options!
+* Brighter LCD Backlight!
+* Dive Bomb Button (2nd Trick Shot)!
+* Custom Rugged Metal Stompbox Design.. pics soon!
+***
 
 What is **Control Freek**?  An electric guitar effects pedal controller.  
 Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stompbox_ to allow the effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing foot switch controls.  

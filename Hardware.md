@@ -5,7 +5,7 @@ Estimated cost: $450 (Purchase on [Etsy.com](Etsy.com) coming soon!) includes:
 * Stomp box:  The foot switch controller - a rugged metal box design is in the works!
 * Datalink cable (standard Ethernet RJ-11) data and power from Breakout box to Stomp box
 * Power supply 110/220VAC to 9V (standard pedal plug and polarity)
-* Software is free!!!  Updates are free!! Right here on this Git... click on "Code" tab (above) then releases (coming Spring 2017)!
+* Android Software is free!!! Updates are free!! Right here on this Git... click on "Code" tab (above) then "Releases" (coming Spring 2017)!  Qt Source code is available here to run on iPhone, Mac, Windows, Linux.. 
 * Hardware will include 30-day money back guarantee - lifetime replace/repair at 1/2 sale price (on date of repair)  
 
 

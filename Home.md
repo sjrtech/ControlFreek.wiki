@@ -9,7 +9,7 @@ NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th pl
 ***
 
 What is **Control Freek**?  An electric guitar effects pedal controller.  
-Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stompbox_ to allow the electric guitart effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing footswitch controls.  
+Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-8/), **BUT** the **Control Freek** uses two pieces: a _breakout box_ and a _stomp box_ to allow the electric guitar effects pedals to be mounted on a shelf or rack drawer AT ARMS REACH - WITHOUT BENDING OVER TO TURN KNOBS and still providing foots witch controls.  
 ![AD1](https://github.com/sjrtech/ControlFreek/blob/master/images/ad_whiteboard.jpg)  
   
 Includes:  
@@ -18,13 +18,13 @@ Includes:
 * Main Output (to amp)  
 * SEVEN Pedal Loops - Connect up to 7 guitar effect pedals and control on/off and change the order!!  Daisy chain more "Breakout" boxes for infinite pedal control!! (Why do I call it Control Freek?)
 * FOUR Auxiliary Outputs (for more guitar amps, mixer or guitar tuner pedal)    
-* SIX Footswitch Outputs - ISOLATED RELAYS to control external audio effects such as amp built-in effects, rack mounted devices, or guitar effect pedals with footswitch inputs  
+* SIX Foot switch Outputs - ISOLATED RELAYS to control external audio effects such as amp built-in effects, rack mounted devices, or guitar effect pedals with foot switch inputs  
 * MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
 ** Select which effects are included and change the order! 
-** Each includes custom footswitch config
+** Each includes custom foot switch config
 ** Each includes custom MIDI messages
-* Loop config select footswitches and "Trick Shot" and "Dive Bomb" footswitches for customizing control (only "Trick Shot" included on prototype pictures)  
+* Loop config select foot switches and "Trick Shot" and "Dive Bomb" foot switches for customizing control (only "Trick Shot" included on prototype pictures)  
 * Configure via Bluetooth and Android Open Source Application (this .git).  iPhone support is planned!!  Developed using Qt.  (Developed and Tested on Linux too!)
   
 [More Software Info](https://github.com/sjrtech/ControlFreek/wiki/Software)

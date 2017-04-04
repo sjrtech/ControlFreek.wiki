@@ -1,6 +1,6 @@
 # Hardware info
 Contact info@sjrtech.com if interested in purchasing hardware.  
-Estimated cost: $450 (Purchase on [Etsy.com](Etsy.com) coming soon!) includes:
+Estimated cost: $450 (Purchase on [Etsy.com](http://www.Etsy.com) coming soon!) includes:
 * Breakout Box: Connect pedals, amp, guitar... everything!!  Bluetooth connect for Config!  Runs on 9VDC.
 * Stomp box:  The foot switch controller - a rugged metal box design is in the works!
 * Datalink cable (standard Ethernet RJ-11) data and power from Breakout box to Stomp box

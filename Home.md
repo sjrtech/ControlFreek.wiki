@@ -1,6 +1,7 @@
 ## SJRtech is proud to introduce the **Control Freek** !!!
 
 _**NEWS (10 July 2017) !!!**_  
+New _rugged heavy gauge metal_ stompbox is ready!!!
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_124059.jpg)
 Check out more pics on the [Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware) page!!
 ***

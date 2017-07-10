@@ -17,10 +17,8 @@ NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th pl
 * Improve the MIDI interface to include IN/OUT/THRU options!
 * Brighter LCD Backlight!
 * Dive Bomb Button (2nd Trick Shot)!
-* Custom Rugged Metal Stomp box Design.. pics soon!
+* Rugged Heavy Gauge Steel Stomp Box!
 ***
-
-Prototype in service for 1 month.. Make some improvements for Spring 2017 release!!
 (Breakout box is on upper left of picture - the orange box with several 1/4" audio sockets)
 ![(breakout)](https://github.com/sjrtech/ControlFreek/blob/master/images/breakout_pedals.jpg)
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_123903.jpg)

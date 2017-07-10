@@ -21,9 +21,7 @@ NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th pl
 ***
 
 Prototype in service for 1 month.. Make some improvements for Spring 2017 release!!
-![(C2Image)](https://github.com/sjrtech/ControlFreek/blob/master/images/C2_Both.JPG)
-![(C3Image)](https://github.com/sjrtech/ControlFreek/blob/master/images/C3_Both.JPG)
-![(C3_backImage)](https://github.com/sjrtech/ControlFreek/blob/master/images/C3_Both_back.JPG)
+(Breakout box is on upper left of picture with orange with several 1/4" audio sockets)
 ![(breakout)](https://github.com/sjrtech/ControlFreek/blob/master/images/breakout_pedals.jpg)
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_123903.jpg)
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_123934.jpg)

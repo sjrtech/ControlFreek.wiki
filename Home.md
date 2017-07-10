@@ -1,6 +1,10 @@
 ## SJRtech is proud to introduce the **Control Freek** !!!
 
 _**NEWS (29 March 2017) !!!**_  
+Check out more pics on the [Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware) page!!
+***
+
+_**NEWS (29 March 2017) !!!**_  
 NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th planned release!
 * Improve the MIDI interface to include IN/OUT/THRU options!
 * Brighter LCD Backlight!

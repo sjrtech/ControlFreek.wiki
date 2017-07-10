@@ -21,7 +21,7 @@ NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th pl
 ***
 
 Prototype in service for 1 month.. Make some improvements for Spring 2017 release!!
-(Breakout box is on upper left of picture with orange with several 1/4" audio sockets)
+(Breakout box is on upper left of picture - the orange box with several 1/4" audio sockets)
 ![(breakout)](https://github.com/sjrtech/ControlFreek/blob/master/images/breakout_pedals.jpg)
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_123903.jpg)
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_123934.jpg)

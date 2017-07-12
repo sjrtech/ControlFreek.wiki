@@ -28,8 +28,8 @@ Includes:
 * MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
 ** Select which pedal loops are active... and change the order! 
-** Each includes custom foot switch config
-** Each includes custom MIDI messages
+** Each Song includes custom foot switch config
+** Each Song includes custom MIDI messages
 * Loop config select foot switches and "Trick Shot" and "Dive Bomb" foot switches for customizing control (only "Trick Shot" included on prototype pictures)  
 * Configure via Bluetooth and Android Open Source Application (this .git).  iPhone support is planned!!  Developed using Qt.  (Developed and Tested on Linux too!)
   

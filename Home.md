@@ -23,11 +23,11 @@ Includes:
 * Main Input (from guitar)  
 * Main Output (to amp)  
 * SEVEN Pedal Loops - Connect up to 7 guitar effect pedals and control on/off and change the order!!  Daisy chain more "Breakout" boxes for infinite pedal control!! (Why do I call it Control Freek?)
-* FOUR Auxiliary Outputs (for more guitar amps, mixer or guitar tuner pedal)    
-* SIX Foot switch Outputs - ISOLATED RELAYS to control external audio effects such as amp built-in effects, rack mounted devices, or guitar effect pedals with foot switch inputs  
+* FOUR Auxiliary Audio Outputs (for more guitar amps, mixer or guitar tuner pedal)    
+* SIX Foot switch Outputs - ISOLATED RELAY controlled Normally Open switches to control external audio effects such as amp built-in effects, rack mounted devices, or guitar effect pedals with foot switch inputs - works like anywhere a foot switch can plug in! 
 * MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
-** Select which effects are included and change the order! 
+** Select which pedal loops are active... and change the order! 
 ** Each includes custom foot switch config
 ** Each includes custom MIDI messages
 * Loop config select foot switches and "Trick Shot" and "Dive Bomb" foot switches for customizing control (only "Trick Shot" included on prototype pictures)  

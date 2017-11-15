@@ -18,7 +18,7 @@ Check out more pics on the [Hardware Info](https://github.com/sjrtech/ControlFre
 
 _**NEWS (29 March 2017) !!!**_  
 NEW REV B. CIRCUIT DESIGN IS READY FOR FAB!! Will be expedited for April 30th planned release!
-* Improve the MIDI interface to include IN/OUT/THRU options!
+* Improve the MIDI interface to include IN/OUT/THRU options!  (MIDI deactivated indefinitely - circuitry is there.  Let me know if you want it!  SJR 11/2017)
 * Brighter LCD Backlight!
 * Dive Bomb Button (2nd Trick Shot)!
 * Custom Rugged Metal Stompbox Design.. pics soon!
@@ -35,7 +35,6 @@ Includes:
 * SEVEN Pedal Loops - Connect up to 7 guitar effect pedals and control on/off and change the order!!  Daisy chain more "Breakout" boxes for infinite pedal control!! (Why do I call it Control Freek?)
 * FOUR Auxiliary Audio Outputs (for more guitar amps, mixer or guitar tuner pedal)    
 * SIX Foot switch Outputs - ISOLATED RELAY controlled Normally Open switches to control external audio effects such as amp built-in effects, rack mounted devices, or guitar effect pedals with foot switch inputs - works like anywhere a foot switch can plug in! 
-* MIDI In/Out - Control external MIDI devices or can be controlled by other MIDI devices  
 * Storage for over 100 custom pedal loop configurations  (total TBD)
 ** Select which pedal loops are active... and change the order! 
 ** Each Song includes custom foot switch config
@@ -47,6 +46,6 @@ Includes:
 
 [More Hardware Info](https://github.com/sjrtech/ControlFreek/wiki/Hardware)
 
-Planned release Spring 2017!!
+Planned release Spring 2017!!  ( Oops.. getting close!!!  Before end of 2017)
 
 For more info or to reserve your hardware email: info@sjrtech.com

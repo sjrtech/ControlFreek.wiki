@@ -1,5 +1,12 @@
 ## SJRtech is proud to introduce the **Control Freek** !!!
 
+_**NEWS (15 November 2017) !!!**_  
+Android App is completed and final testing stages!!!
+![(App1)](https://github.com/sjrtech/ControlFreek/blob/master/images/App_0_7.png)
+![(App1)](https://github.com/sjrtech/ControlFreek/blob/master/images/App_0_7_Song.png)
+Check out more pics on the [Software Info](https://github.com/sjrtech/ControlFreek/wiki/Software) page!!
+***
+
 _**NEWS (10 July 2017) !!!**_  
 New _rugged heavy gauge metal_ stompbox is ready!!!
 ![(stomp)](https://github.com/sjrtech/ControlFreek/blob/master/images/20170630_124059.jpg)

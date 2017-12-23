@@ -8,10 +8,7 @@ _Android App_ is completed and in final testing stages!!!
 [Check out the User Manual PDF for a more detailed description!!](https://github.com/sjrtech/ControlFreek/blob/master/images/User_Manual_draft_2.pdf)
 
 Configure and control the Control Freek "breakout" box.  Each "song" can be backed up on the controlling device (ie. phone, tablet, PC).
-Some sample screenshots below...
 
-![(App1)](https://github.com/sjrtech/ControlFreek/blob/master/images/App_0_7.png)
-![(App2)](https://github.com/sjrtech/ControlFreek/blob/master/images/App_0_7_Song.png)
 ***
 
 Version 0.4 is ready for testing!!

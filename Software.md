@@ -4,6 +4,9 @@ Software is free!!! Updates are free!! Right here on this Git... click on "Code"
 Join the development effort and make your own mods for your own style of playing!!  .. Or just download the release and enjoy! Remember, the app doesn't _DO_ anything by itself.  It connects via Bluetooth to the _Control Freek Breakout_ box, where all the effect pedals are connected, and allows you to configure and control the system. 
 
 _Android App_ is completed and in final testing stages!!!  
+
+[Check out the User Manual PDF for a more detailed description!!](https://github.com/sjrtech/ControlFreek/blob/master/images/User_Manual_draft_2.pdf)
+
 Configure and control the Control Freek "breakout" box.  Each "song" can be backed up on the controlling device (ie. phone, tablet, PC).
 Some sample screenshots below...
 

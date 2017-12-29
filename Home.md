@@ -6,6 +6,8 @@ Similar in function to [Boss(tm) ES-8](https://www.boss.info/global/products/es-
 
 [Check out the User Manual PDF for a more detailed description!!](https://github.com/sjrtech/ControlFreek/blob/master/images/User_Manual_draft_2.pdf)
 
+[Download the Android Software Installer - Click Here](https://github.com/sjrtech/ControlFreek/blob/master/buildAndroid/android-build/build/outputs/apk/android-build-debug.apk)
+
 Includes:  
 * PURE analog - no digital sampling - **preserves your sound** - Handles over-driven signals up to ~3Vp-p!!
 * Main Input (from guitar)  

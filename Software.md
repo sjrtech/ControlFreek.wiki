@@ -1,5 +1,5 @@
 # Control Freek Software
-Software is free!!! Updates are free!! Right here on this Git... click on "Code" tab (above)!  Qt 5.8 _Open Source_ code is available here to run on iPhone, Mac, Windows, Linux...  in theory, whatever runs Qt apps!
+Software is free!!! Updates are free!! Right here on this Git... click on "Code" tab (above)!  Qt 5.8 _Open Source_ code is available here to run on Android, iPhone, Mac, Windows, Linux...  in theory, whatever runs Qt apps!
 
 Join the development effort and make your own mods for your own style of playing!!  .. Or just download the release and enjoy! Remember, the app doesn't _DO_ anything by itself.  It connects via Bluetooth to the _Control Freek Breakout_ box, where all the effect pedals are connected, and allows you to configure and control the system. 
 
